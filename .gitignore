@@ -1,0 +1,20 @@
+# Python env
+venv/
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and results (keep small results if needed)
+logs/
+results/
+
+# Large data / model caches (do not push heavy binaries)
+data/*.npy
+data/model*
+data/*_cache/
+*.safetensors
+
+# OS
+.DS_Store
