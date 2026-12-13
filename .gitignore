@@ -8,7 +8,6 @@ __pycache__/
 
 # Logs and results (keep small results if needed)
 logs/
-results/
 
 # Large data / model caches (do not push heavy binaries)
 data/*.npy
